@@ -383,11 +383,18 @@ Compared with aggressive heuristic GEO or naive single-model rewriting, MAGEO is
 If you find this repository useful in your research, please cite the corresponding paper once the bibliographic entry is finalized.
 
 ```bibtex
-@article{wu2026experience,
-  title={From Experience to Skill: Multi-Agent Generative Engine Optimization via Reusable Strategy Learning},
-  author={Wu, Beining and Mao, Fuyou and Lin, Jiong and Yang, Cheng and Lu, Jiaxuan and Guo, Yifu and Zhang, Siyu and Wu, Yifan and Huang, Ying and Li, Fu},
-  journal={arXiv preprint arXiv:2604.19516},
-  year={2026}
+@inproceedings{wu2026experience,
+  title = {From Experience to Skill: Multi-Agent Generative Engine Optimization via Reusable Strategy Learning},
+  author = {Wu, Beining and Mao, Fuyou and Lin, Jiong and Yang, Cheng and Lu, Jiaxuan and Guo, Yifu and Zhang, Siyu and Wu, Yifan and Huang, Ying and Li, Fu},
+  editor = {Liakata, Maria and Moreira, Viviane P. and Zhang, Jiajun and Jurgens, David},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
+  pages = {43305--43315},
+  month = jul,
+  year = {2026},
+  address = {San Diego, California, United States},
+  publisher = {Association for Computational Linguistics},
+  url = {https://aclanthology.org/2026.findings-acl.2149/},
+  isbn = {979-8-89176-395-1}
 }
 ```
 
